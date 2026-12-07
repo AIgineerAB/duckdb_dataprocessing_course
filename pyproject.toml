@@ -1,0 +1,11 @@
+[project]
+name = "duckdb-dataprocessing-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.2",
+    "polars>=2.2.0",
+]
