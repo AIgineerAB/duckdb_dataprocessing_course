@@ -1,5 +1,5 @@
 # generated large csv file
-large_dataset.csv
+large_dataset*.csv
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
