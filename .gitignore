@@ -1,3 +1,9 @@
+# mac
+.DS_Store
+
+# generated large csv file
+large_dataset*.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
